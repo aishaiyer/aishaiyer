@@ -1,5 +1,5 @@
 # Hi, I’m Aishwarya Iyer 👋
-I'm an Astrophysicst (NASA Postdoctoral Fellow) at NASA Goddard Space Flight Center. 
+I'm an Astrophysicst (Giacconi Prize Fellow) at the Space Telescope Science Institute. 
 
 In other words, I'm a **Computational Scientist → Machine Learning & Data Scientist**
 
@@ -70,6 +70,6 @@ Building ML systems that are:
 
 ## Connect with me:
 LinkedIn: www.linkedin.com/in/aishaiyer
-Email: aishwarya.iyer@nasa.gov | aishwarya.iyer.phd@gmail.com  
+Email: aiyer@stsci.edu | aiyer13@asu.edu  
 
 Thanks for visiting!
